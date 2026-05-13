@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>秋季雅韻 - 服飾預購表單</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>秋季雅韻系列</h1>
+            <p>感受秋日的微風與暖陽，為您的衣櫥添增一份柔和美感。</p>
+            <img src="hero.png" alt="秋季服飾特寫" class="hero-img">
+        </header>
+
+        <section class="product-grid">
+            <div class="product-card">
+                <span class="product-code">FALL-2026-01</span>
+                <img src="hero.png" alt="大地色系羊毛大衣">
+                <h3>大地色系羊毛大衣</h3>
+                <p>極簡廓形，優雅百搭。精選澳洲羊毛，手感軟糯，秋冬保暖首選。</p>
+                <div class="price">NT$ 3,280</div>
+            </div>
+            <div class="product-card">
+                <span class="product-code">FALL-2026-02</span>
+                <img src="sweater.png" alt="極簡羊絨衫">
+                <h3>雲朵柔軟羊絨衫</h3>
+                <p>輕如雲朵，暖如午後陽光。採用頂級山羊絨，給肌膚最親密的呵護。</p>
+                <div class="price">NT$ 1,880</div>
+            </div>
+            <div class="product-card">
+                <span class="product-code">FALL-2026-03</span>
+                <img src="scarf.png" alt="復古格紋圍巾">
+                <h3>復古英倫格紋圍巾</h3>
+                <p>經典不敗的格紋設計，增添一份溫婉氣息。加厚面料，多樣穿搭可能。</p>
+                <div class="price">NT$ 850</div>
+            </div>
+            <div class="product-card">
+                <span class="product-code">FALL-2026-04</span>
+                <img src="boots.png" alt="皮革短靴">
+                <h3>楓葉紅皮革踝靴</h3>
+                <p>柔軟真皮打造，舒適不磨腳。精緻剪裁修飾足部線條，優雅隨行。</p>
+                <div class="price">NT$ 2,580</div>
+            </div>
+        </section>
+
+        <section class="form-container">
+            <form id="preorderForm">
+                <h3 class="section-title">1. 個人資料</h3>
+                <div class="form-group">
+                    <label for="name">姓名</label>
+                    <input type="text" id="name" name="name" placeholder="請輸入姓名" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">收件地址</label>
+                    <input type="text" id="address" name="address" placeholder="請輸入詳細地址" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">電話</label>
+                        <input type="tel" id="phone" name="phone" placeholder="例如：0912345678" required>
+                        <span class="error-message" id="phoneError">請輸入正確的電話格式 (10位數字)</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                        <span class="error-message" id="emailError">請輸入正確的 Email 格式</span>
+                    </div>
+                </div>
+
+                <h3 class="section-title">2. 預購相關資訊</h3>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="productCode">商品代號</label>
+                        <input type="text" id="productCode" name="productCode" placeholder="如：FALL-2026-01" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="orderDate">訂購日期</label>
+                        <input type="date" id="orderDate" name="orderDate" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="paymentMethod">支付方式</label>
+                        <select id="paymentMethod" name="paymentMethod" required>
+                            <option value="">請選擇</option>
+                            <option value="credit_card">信用卡</option>
+                            <option value="bank_transfer">銀行轉帳</option>
+                            <option value="line_pay">Line Pay</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="shippingMethod">運送方式</label>
+                        <select id="shippingMethod" name="shippingMethod" required>
+                            <option value="">請選擇</option>
+                            <option value="home_delivery">宅配到府</option>
+                            <option value="store_pickup">超商取貨</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="submit" id="submitBtn">提交預購單</button>
+            </form>
+        </section>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
